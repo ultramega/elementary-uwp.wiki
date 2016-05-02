@@ -1,6 +1,6 @@
 # Translating Elementary
 
-Translating this app is simply a matter of creating two files, Resources.resw and Elements.resw, and changing the values into your language. These files must be placed in the `Elementary/Strings/xx` directory where _xx_ is the language code.
+Translating this app is simply a matter of creating two files, Resources.resw and Elements.resw, and changing the values into your language. The values to change are the contents of the `value` tags within `data` tags. These files must be placed in the `Elementary/Strings/xx` directory where _xx_ is the language code.
 
 Github users can fork the repository, add their translated files, and then create a pull request. If you are not a Github user, you can simply email your translations to elementary@ultramegasoft.com. Be sure to include how you'd like to be credited in your pull request or email.
 
@@ -162,9 +162,15 @@ Here's the English version of the resource files with all translatable items inc
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- ... -->
+  <!--
+    Names of the element categories separated by semicolons.
+  -->
   <data name="Categories" xml:space="preserve">
     <value>Non-metal;Noble gas;Alkali metal;Alkaline earth metal;Metalloid;Halogen;Metal;Transition metal;Lanthanide;Actinide</value>
   </data>
+  <!--
+    List of element names identified by their atomic number.
+  -->
   <data name="Name.001" xml:space="preserve">
     <value>Hydrogen</value>
   </data>
@@ -519,6 +525,12 @@ Here's the English version of the resource files with all translatable items inc
   <data name="Name.118" xml:space="preserve">
     <value>Ununoctium</value>
   </data>
+  <!--
+    List of Wikipedia pages for each element identified by their atomic number.
+
+    These are usually just the name of the element, but there may be exceptions in cases of
+    ambiguity.
+  -->
   <data name="Wiki.001" xml:space="preserve">
     <value>Hydrogen</value>
   </data>
@@ -873,6 +885,9 @@ Here's the English version of the resource files with all translatable items inc
   <data name="Wiki.118" xml:space="preserve">
     <value>Ununoctium</value>
   </data>
+  <!--
+    The language code subdomain of Wikipedia.
+  -->
   <data name="Wiki.Language" xml:space="preserve">
     <value>en</value>
   </data>
