@@ -12,6 +12,12 @@ Here is the English version of the store description. Create a translated versio
 [title]
 Elementary (Periodic Table)
 
+[keywords]
+Science
+Chemistry
+Elements
+Periodic Table
+
 [short-description]
 Open-source Periodic Table of the Elements and element reference app.
 
@@ -24,7 +30,7 @@ Features:
 - Easy access to Wikipedia and a YouTube video on the element
 - Free with absolutely no ads!
 
-Videos provided by Periodic Table of Videos (http://www.periodicvideos.com/)
+Videos provided by Periodic Videos (http://www.periodicvideos.com/)
 
 Licensed under The MIT License
 Source available at: https://github.com/ultramega/elementary
