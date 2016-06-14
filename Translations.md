@@ -10,7 +10,7 @@ Here is the English version of the store description. Create a translated versio
 
 ```
 [title]
-Elementary (Periodic Table)
+Elementary: Periodic Table
 
 [keywords]
 Science
