@@ -49,6 +49,12 @@ Here's the English version of the resource files with all translatable items inc
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- ... -->
+  <data name="AppDescription" xml:space="preserve">
+    <value>Open-source Periodic Table of the Elements and element reference app.</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>Elementary: Periodic Table</value>
+  </data>
   <data name="Button.Sort.Content" xml:space="preserve">
     <value>Sort</value>
   </data>
@@ -66,6 +72,9 @@ Here's the English version of the resource files with all translatable items inc
   </data>
   <data name="Label.Abundance.Text" xml:space="preserve">
     <value>Abundance:</value>
+  </data>
+  <data name="Label.BlockColors.Text" xml:space="preserve">
+    <value>Color by:</value>
   </data>
   <data name="Label.Boil.Text" xml:space="preserve">
     <value>Boiling Point:</value>
@@ -86,7 +95,7 @@ Here's the English version of the resource files with all translatable items inc
     <value>Group, Period, Block:</value>
   </data>
   <data name="Label.Heat.Text" xml:space="preserve">
-    <value>Heat:</value>
+    <value>Specific Heat:</value>
   </data>
   <data name="Label.Melt.Text" xml:space="preserve">
     <value>Melting Point:</value>
@@ -99,6 +108,9 @@ Here's the English version of the resource files with all translatable items inc
   </data>
   <data name="Label.Number.Text" xml:space="preserve">
     <value>Atomic Number:</value>
+  </data>
+  <data name="Label.SubtextValue.Text" xml:space="preserve">
+    <value>Display:</value>
   </data>
   <data name="Label.Symbol.Text" xml:space="preserve">
     <value>Symbol:</value>
@@ -141,6 +153,9 @@ Here's the English version of the resource files with all translatable items inc
   </data>
   <data name="Sort.Number.Text" xml:space="preserve">
     <value>Atomic Number</value>
+  </data>
+  <data name="SubtextValues" xml:space="preserve">
+    <value>Atomic Weight;Density (g/cm³);Melting Point (K);Boiling Point (K);Specific Heat (J/g·K);Electronegativity (Pauling);Abundance (mg/kg)</value>
   </data>
   <data name="Title.ElementDetails" xml:space="preserve">
     <value>Element Details - {0}</value>
