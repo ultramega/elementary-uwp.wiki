@@ -46,9 +46,24 @@ Here's the English version of the resource files with all translatable items inc
 
 ### Elementary/Strings/en-US/Resources.resw
 ```xml
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- ... -->
+  <data name="About.License.Text" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="About.Sources.Text" xml:space="preserve">
+    <value>Sources</value>
+  </data>
+  <data name="About.Support.Text" xml:space="preserve">
+    <value>Support</value>
+  </data>
+  <data name="About.Version.Text" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="About.Website.Text" xml:space="preserve">
+    <value>Website</value>
+  </data>
   <data name="AppDescription" xml:space="preserve">
     <value>Open-source Periodic Table of the Elements and element reference app.</value>
   </data>
@@ -59,76 +74,85 @@ Here's the English version of the resource files with all translatable items inc
     <value>Sort</value>
   </data>
   <data name="Button.Video.ToolTipService.ToolTip" xml:space="preserve">
-    <value>Watch Video</value>
+    <value>Watch video</value>
   </data>
   <data name="Button.Wiki.ToolTipService.ToolTip" xml:space="preserve">
     <value>Wikipedia</value>
+  </data>
+  <data name="Dialog.About.Title" xml:space="preserve">
+    <value>About Elementary</value>
+  </data>
+  <data name="Dialog.About.PrimaryButtonText" xml:space="preserve">
+    <value>Close</value>
   </data>
   <data name="Dialog.Details.PrimaryButtonText" xml:space="preserve">
     <value>Close</value>
   </data>
   <data name="Input.Filter.PlaceholderText" xml:space="preserve">
-    <value>Filter by Name or Symbol</value>
+    <value>Filter by name or symbol</value>
   </data>
   <data name="Label.Abundance.Text" xml:space="preserve">
-    <value>Abundance:</value>
+    <value>Abundance</value>
   </data>
   <data name="Label.BlockColors.Text" xml:space="preserve">
-    <value>Color by:</value>
+    <value>Color by</value>
   </data>
   <data name="Label.Boil.Text" xml:space="preserve">
-    <value>Boiling Point:</value>
+    <value>Boiling point</value>
   </data>
   <data name="Label.Category.Text" xml:space="preserve">
-    <value>Category:</value>
+    <value>Category</value>
   </data>
   <data name="Label.Configuration.Text" xml:space="preserve">
-    <value>Electron Configuration:</value>
+    <value>Electron configuration</value>
   </data>
   <data name="Label.Density.Text" xml:space="preserve">
-    <value>Density:</value>
+    <value>Density</value>
   </data>
   <data name="Label.Electrons.Text" xml:space="preserve">
-    <value>Electrons Per Shell:</value>
+    <value>Electrons per shell</value>
   </data>
   <data name="Label.GPB.Text" xml:space="preserve">
-    <value>Group, Period, Block:</value>
+    <value>Group, period, block</value>
   </data>
   <data name="Label.Heat.Text" xml:space="preserve">
-    <value>Specific Heat:</value>
+    <value>Specific heat</value>
+  </data>
+  <data name="Label.Isotopes.Text" xml:space="preserve">
+    <value>Common isotopes</value>
   </data>
   <data name="Label.Melt.Text" xml:space="preserve">
-    <value>Melting Point:</value>
+    <value>Melting point</value>
   </data>
   <data name="Label.Name.Text" xml:space="preserve">
-    <value>Name:</value>
+    <value>Name</value>
   </data>
   <data name="Label.Negativity.Text" xml:space="preserve">
-    <value>Electronegativity:</value>
+    <value>Electronegativity</value>
   </data>
   <data name="Label.Number.Text" xml:space="preserve">
-    <value>Atomic Number:</value>
+    <value>Atomic number</value>
   </data>
   <data name="Label.SubtextValue.Text" xml:space="preserve">
-    <value>Display:</value>
+    <value>Display</value>
   </data>
   <data name="Label.Symbol.Text" xml:space="preserve">
-    <value>Symbol:</value>
+    <value>Symbol</value>
   </data>
   <data name="Label.Weight.Text" xml:space="preserve">
-    <value>Atomic Weight:</value>
+    <value>Atomic weight</value>
+  </data>
+  <data name="Menu.About.Label" xml:space="preserve">
+    <value>About</value>
   </data>
   <data name="Menu.ListView.Label" xml:space="preserve">
-    <value>List View</value>
+    <value>List view</value>
   </data>
   <data name="Menu.Settings.Label" xml:space="preserve">
-    <value>Options</value>
+    <value>Settings</value>
   </data>
   <data name="Settings.DarkTheme.Button.Text" xml:space="preserve">
-    <value>Use the dark theme</value>
-  </data>
-  <data name="Settings.DarkTheme.Header.Text" xml:space="preserve">
-    <value>Dark Theme</value>
+    <value>Dark theme</value>
   </data>
   <data name="Settings.ElementColors.Block.Content" xml:space="preserve">
     <value>Block</value>
@@ -140,37 +164,49 @@ Here's the English version of the resource files with all translatable items inc
     <value>Property to use to color the elements</value>
   </data>
   <data name="Settings.ElementColors.Header.Text" xml:space="preserve">
-    <value>Element Colors</value>
+    <value>Element colors</value>
+  </data>
+  <data name="Settings.ShowControls.Description.Content" xml:space="preserve">
+    <value>Show the controls for the Periodic Table in the table view</value>
+  </data>
+  <data name="Settings.ShowControls.Header.Text" xml:space="preserve">
+    <value>Periodic Table controls</value>
+  </data>
+  <data name="Settings.SubtextValue.Description.Text" xml:space="preserve">
+    <value>The value to display under the element symbol</value>
+  </data>
+  <data name="Settings.SubtextValue.Header.Text" xml:space="preserve">
+    <value>Block value</value>
   </data>
   <data name="Settings.TemperatureUnits.Description.Text" xml:space="preserve">
     <value>Units used to display temperature values</value>
   </data>
   <data name="Settings.TemperatureUnits.Header.Text" xml:space="preserve">
-    <value>Temperature Units</value>
+    <value>Temperature units</value>
   </data>
   <data name="Sort.Name.Text" xml:space="preserve">
-    <value>Element Name</value>
+    <value>Element name</value>
   </data>
   <data name="Sort.Number.Text" xml:space="preserve">
-    <value>Atomic Number</value>
+    <value>Atomic number</value>
   </data>
   <data name="SubtextValues" xml:space="preserve">
-    <value>Atomic Weight;Density (g/cm³);Melting Point (K);Boiling Point (K);Specific Heat (J/g·K);Electronegativity (Pauling);Abundance (mg/kg)</value>
+    <value>Atomic weight;Density (g/cm³);Melting point (K);Boiling point (K);Specific heat (J/g·K);Electronegativity (Pauling);Abundance (mg/kg)</value>
   </data>
   <data name="Title.ElementDetails" xml:space="preserve">
-    <value>Element Details - {0}</value>
+    <value>Element details for {0}</value>
   </data>
   <data name="Title.ElementList" xml:space="preserve">
-    <value>List of Elements</value>
+    <value>List of elements</value>
   </data>
   <data name="Title.PeriodicTable.Text" xml:space="preserve">
     <value>Periodic Table of the Elements</value>
   </data>
   <data name="Title.Settings.Text" xml:space="preserve">
-    <value>Elementary Options</value>
+    <value>Elementary settings</value>
   </data>
   <data name="Title.Sort.Text" xml:space="preserve">
-    <value>Sort by:</value>
+    <value>Sort by</value>
   </data>
   <data name="Unknown" xml:space="preserve">
     <value>unknown</value>
