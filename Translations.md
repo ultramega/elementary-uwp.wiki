@@ -2,7 +2,7 @@
 
 Translating this app is simply a matter of creating two files, Resources.resw and Elements.resw, and changing the values into your language. The values to change are the contents of the `value` tags within `data` tags. These files must be placed in the `Elementary/Strings/xx` directory where _xx_ is the language code.
 
-Github users can fork the repository, add their translated files, and then create a pull request. If you are not a Github user, you can simply email your translations to elementary@ultramegasoft.com. Be sure to include how you'd like to be credited in your pull request or email.
+Github users can fork the repository, add their translated files, and then create a pull request.
 
 ## Store Description
 
@@ -34,10 +34,6 @@ Videos provided by Periodic Videos (http://www.periodicvideos.com/)
 
 Licensed under The MIT License
 Source available at: https://github.com/ultramega/elementary-uwp
-
-Twitter: https://twitter.com/ultramegasoft
-Facebook: https://www.facebook.com/ultramegasoft
-Google+: https://plus.google.com/+UltraMegaSoftware
 ```
 
 ## Files
