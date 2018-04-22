@@ -51,9 +51,6 @@ Here's the English version of the resource files with all translatable items inc
   <data name="About.Sources.Text" xml:space="preserve">
     <value>Sources</value>
   </data>
-  <data name="About.Support.Text" xml:space="preserve">
-    <value>Support</value>
-  </data>
   <data name="About.Version.Text" xml:space="preserve">
     <value>Version</value>
   </data>
